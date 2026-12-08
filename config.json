@@ -531,6 +531,20 @@
             "integrationUrl": "https://app.morpho.org/ethereum/market/0x4c958cf6158f5209d40da1eaf68957527b3b8ec08cfeaee3a20366dcd8734103",
             "description": "The PT-trUSD-25FEB2027 is the asset used as collateral in a Morpho market with USDC as the loan token.",
             "subtitle": "USDC"
+          },
+          {
+            "chainId": 1,
+            "address": "0x5fa2b8e778eefc416811cd13322fac6eb36f29e0",
+            "integrationUrl": "https://app.morpho.org/ethereum/market/0xcafdf03ed1f5eeb2cce2107dd0ba55faa56b86757b8b4737dccc3b0734acf7ec",
+            "description": "The PT-reUSD-20MAY2027 is the asset used as collateral in a Morpho market with USDT as the loan token.",
+            "subtitle": "USDT"
+          },
+          {
+            "chainId": 1,
+            "address": "0x5fa2b8e778eefc416811cd13322fac6eb36f29e0",
+            "integrationUrl": "https://app.morpho.org/ethereum/market/0x3db97ef6275e32389d0b6fb5d342e8c1d04b6bd867d99cb8bdcef177a8dc5b3b",
+            "description": "The PT-reUSD-20MAY2027 is the asset used as collateral in a Morpho market with USDC as the loan token.",
+            "subtitle": "USDC"
           }
         ],
         "yt": [],
