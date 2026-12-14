@@ -144,5 +144,13 @@ metadata:
       description: >-
         The PT-reUSD-20MAY2027 is the asset used as collateral in a Morpho
         market with USDC as the loan token.
+    - chainId: 143
+      address: '0x49a27506a607658956afb03ecbbf803a7075ea83'
+      subtitle: AUSD
+      integrationUrl: >-
+        https://app.morpho.org/monad/market/0x02f034dab8d4de644eb4b38407b61b519266b6442cc63f13e6b8352c30d5a71d
+      description: >-
+        The PT-strUSD-4FEB2027 is the asset used as collateral in a Morpho
+        market with AUSD as the loan token.
   yt: []
   lp: []
