@@ -136,5 +136,13 @@ metadata:
       description: >-
         The PT-USD3-15JUL2027 is the asset used as collateral in a Morpho market
         with USDC as the loan token.
+    - chainId: 1
+      address: '0xd59836101ff3b1dfb1da95ba541a68ae3d5fd76e'
+      subtitle: USDT
+      integrationUrl: >-
+        https://app.morpho.org/ethereum/market/0x31574e41d775153b4eff2f32f6c00a0bc021d62b61132935a21ccc561cd7d882
+      description: >-
+        The PT-USD3-15JUL2027 is the asset used as collateral in a Morpho market
+        with USDT as the loan token.
   yt: []
   lp: []
