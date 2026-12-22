@@ -152,5 +152,21 @@ metadata:
       description: >-
         The PT-USD3-15JUL2027 is the asset used as collateral in a Morpho market
         with USDT as the loan token.
+    - chainId: 747474
+      address: '0x063d8072915ae151e1011023278481934ae1a39c'
+      subtitle: vbUSDC
+      integrationUrl: >-
+        https://app.morpho.org/katana/market/0xc715b319c48d69c9b176297a1ae175d61e4facb4e9a2c00ffd00026c5a54a5da
+      description: >-
+        The PT-siUSD-7JAN2027-(ETH) is the asset used as collateral in a Morpho
+        market with vbUSDC as the loan token.
+    - chainId: 196
+      address: '0xd060cc9834cf655cde650dd0c78ac59d98f690a1'
+      subtitle: USDC
+      integrationUrl: >-
+        https://app.morpho.org/xlayer/market/0x098d6d36afa41af228719f57ae4a0c91b29ba24f188c5bf072fb6c074d580a5b
+      description: >-
+        The PT-USDat-24JUN2027 is the asset used as collateral in a Morpho
+        market with USDC as the loan token.
   yt: []
   lp: []
