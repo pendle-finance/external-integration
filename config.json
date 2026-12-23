@@ -29,6 +29,27 @@
             "integrationUrl": "https://app.aave.com/reserve-overview/?underlyingAsset=0x5ea1f184af5ced57725213d8267b5c4c834557d4&marketName=proto_xlayer_v3",
             "description": "PT-USDG-25FEB2027 can be used as collateral to borrow GHO on Aave",
             "subtitle": "GHO"
+          },
+          {
+            "chainId": 9745,
+            "address": "0x257561233419039bec3a28be717d14b4f490883d",
+            "integrationUrl": "https://app.aave.com/reserve-overview/?underlyingAsset=0x257561233419039bec3a28be717d14b4f490883d&marketName=proto_plasma_v3",
+            "description": "PT-sUSDE-28JAN2027 can be used as collateral to borrow USDe on Aave",
+            "subtitle": "USDe"
+          },
+          {
+            "chainId": 9745,
+            "address": "0x257561233419039bec3a28be717d14b4f490883d",
+            "integrationUrl": "https://app.aave.com/reserve-overview/?underlyingAsset=0x257561233419039bec3a28be717d14b4f490883d&marketName=proto_plasma_v3",
+            "description": "PT-sUSDE-28JAN2027 can be used as collateral to borrow USDT0 on Aave",
+            "subtitle": "USDT0"
+          },
+          {
+            "chainId": 9745,
+            "address": "0x257561233419039bec3a28be717d14b4f490883d",
+            "integrationUrl": "https://app.aave.com/reserve-overview/?underlyingAsset=0x257561233419039bec3a28be717d14b4f490883d&marketName=proto_plasma_v3",
+            "description": "PT-sUSDE-28JAN2027 can be used as collateral to borrow GHO on Aave",
+            "subtitle": "GHO"
           }
         ],
         "yt": [],
