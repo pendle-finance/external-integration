@@ -523,6 +523,13 @@
             "integrationUrl": "https://app.morpho.org/ethereum/market/0x1922c630d3d33a7020de10dd3fdd66d811535da98b8420afe264cccf8af49de6",
             "description": "The PT-sUSDD-25FEB2027 is the asset used as collateral in a Morpho market with USDT as the loan token.",
             "subtitle": "USDT"
+          },
+          {
+            "chainId": 8453,
+            "address": "0xd0a3fdc6c4d8c427dc57402c837f99942c65a7a8",
+            "integrationUrl": "https://app.morpho.org/base/market/0xc6231669cafcfe41d4b72840d1c2f8e5254924699e30ee5462c6fd4944a6b405",
+            "description": "The PT-USD3-25MAR2027 is the asset used as collateral in a Morpho market with USDC as the loan token.",
+            "subtitle": "USDC"
           }
         ],
         "yt": [],
