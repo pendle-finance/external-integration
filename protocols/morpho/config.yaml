@@ -176,5 +176,13 @@ metadata:
       description: >-
         The PT-sUSDD-25FEB2027 is the asset used as collateral in a Morpho
         market with USDT as the loan token.
+    - chainId: 8453
+      address: '0xd0a3fdc6c4d8c427dc57402c837f99942c65a7a8'
+      subtitle: USDC
+      integrationUrl: >-
+        https://app.morpho.org/base/market/0xc6231669cafcfe41d4b72840d1c2f8e5254924699e30ee5462c6fd4944a6b405
+      description: >-
+        The PT-USD3-25MAR2027 is the asset used as collateral in a Morpho market
+        with USDC as the loan token.
   yt: []
   lp: []
